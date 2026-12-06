@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gojo: Curse Defense</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="ui"><b style="letter-spacing:2px">GOJO · CURSE DEFENSE</b><button id="sw" style="padding:6px 12px;font-size:12px">Swap hands</button><span id="st" style="opacity:.7;font-size:13px"></span></div>
+<div id="hint">
+<b>Two hands (palms open, fingers stretched)</b><br>
+<span style="color:#6cf">Right hand → LAPSE: BLUE</span> (pulls curses in + damage)<br>
+<span style="color:#f66">Left hand → REVERSAL: RED</span> (blasts curses away + damage)<br>
+<span style="color:#c6f">Bring both hands together → HOLLOW PURPLE</span> (annihilates)<br>
+<span style="opacity:.7">Small versions: ☝️ index = Blue · 🖕 middle = Red · ✌️ V = both, close the V = small Purple.<br>Techniques drain Cursed Energy; kills refill it. Protect the barrier at the bottom!</span></div>
+<div class="ov" id="start"><h1 style="margin:0;letter-spacing:3px">CURSE DEFENSE</h1><div style="opacity:.8;max-width:420px">Stand back so the camera sees both hands. Use good lighting.</div><button id="go" style="font-size:20px;padding:16px 36px">Start camera</button></div>
+<div class="ov" id="over" style="display:none"><h1 style="margin:0;color:#f55;letter-spacing:3px">BARRIER BROKEN</h1><div id="final" style="font-size:22px"></div><button id="again" style="font-size:20px;padding:14px 32px">Play again</button></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js"></script>
+<script src="js/game.js"></script>
+</body></html>
